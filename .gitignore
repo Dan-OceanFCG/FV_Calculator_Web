@@ -1,0 +1,22 @@
+# PyCharm
+.idea/
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Credentials
+config.ini
+config.json
+.env
+
+# Windows
+Thumbs.db
+desktop.ini

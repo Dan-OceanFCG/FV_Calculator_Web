@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Future Value Calculator</title>
+
+    <link rel="stylesheet"
+          hrefcss') }}
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Future Value Calculator</h1>
+
+    <form method="POST">
+
+        <label>Monthly Investment</label>
+        <input type="number"
+               name="monthlyInvestment"
+               step="0.01"
+               required>
+
+        <label>Annual Interest Rate (%)</label>
+        <input type="number"
+               name="yearlyRate"
+               step="0.01"
+               required>
+
+        <label>Number of Months</label>
+        <input type="number"
+               name="months"
+               required>
+
+        <button type="submit">
+            Calculate
+        </button>
+
+    </form>
+
+    {% if result is not none %}
+    <div class="result">
+        Future Value:
+        <strong>${{ "{:,.2f}".format(result) }}</strong>
+    </div>
+    {% endif %}
+
+</div>
+
+</body>
+</html>
